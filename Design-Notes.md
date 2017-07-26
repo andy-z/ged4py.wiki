@@ -11,4 +11,4 @@ Level-2 API should provide primitives that are useful for extracting all GEDCOM 
 2. Above probably implies iteration-style API for accessing of level-0 records. It should be OK to keep all subordinate records of that level-0 record in memory to avoid frequent file access when accessing sub-records.
 3. Navigation between records (e.g. between `INDI` and `FAM`) should be simple and efficient. This sort of contradicts to point 1 above as the referenced records are not necessarily in memory. Some sort of "paging" mechanism would be needed to support dereferencing of the out-of-memory objects. Additionally a subset of records that are frequently referenced and have relatively small size (e.g. `FAM`) could be kept in memory.
 4. Above probably implies some sort of indexing of the records which are not in memory. Could be done for example by doing firs pass over whole file to just indexing positions of level-0 records in the file.
-
+5. Also if file has some very large objects (e.g. multimedia) then reading of those object into memory could be delayed.
