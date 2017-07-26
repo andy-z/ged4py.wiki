@@ -1,1 +1,1 @@
-Welcome to the ged4py wiki!
+This wiki in its present state is not very useful for users, and it is not meant to be. User-level documentation should appear in the package documents, but this wiki will be used primarily for development process. It will contain discussion of various design issues and decisions that guide development process.
